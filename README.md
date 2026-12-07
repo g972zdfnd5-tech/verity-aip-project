@@ -54,6 +54,3 @@ pytest
 | Саша | `verity/game.py` | `tests/test_game.py`, `tests/conftest.py` |
 | Даша | `main.py`, `verity/level.py`, `verity/errors.py`, `levels/level_map.json` | `tests/test_main.py`, `tests/test_level.py` |
 | Ясин | `verity/physics.py`, `verity/session.py`, `verity/storage.py` | `tests/test_physics.py`, `tests/test_session.py`, `tests/test_storage.py`, `tests/test_level_solvable.py` |
-
-Таблица закрепляет зоны ответственности. Личный вклад каждый участник
-подтверждает своими изменениями, тестами и документацией.
