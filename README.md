@@ -52,5 +52,7 @@ pytest
 | Участник | Рабочий код и данные | Тесты |
 | --- | --- | --- |
 | Саша | `verity/game.py` | `tests/test_game.py`, `tests/conftest.py` |
-| Даша | `main.py`, `verity/level.py`, `verity/errors.py`, `levels/level_map.json` | `tests/test_main.py`, `tests/test_level.py` |
+| Даша | `main.py`, `verity/level.py`, `verity/errors.py` | `tests/test_main.py`, `tests/test_level.py` |
 | Ясин | `verity/physics.py`, `verity/session.py`, `verity/storage.py` | `tests/test_physics.py`, `tests/test_session.py`, `tests/test_storage.py`, `tests/test_level_solvable.py` |
+
+Файл `levels/level_map.json` сгенерирован ИИ.
